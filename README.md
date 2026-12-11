@@ -200,9 +200,8 @@ Pour la lancer : exécuter le `KIT DE SURVIE`, la `#cellule 30`, puis la cellule
 
 La liste complète figure dans le rapport (`docs/rapport.pdf`).
 
-## Auteurs et licence
+## Auteurs
 
-- **Auteurs :** [Prénom NOM] · [Prénom NOM] — Encadrant(e) : [Nom] — [Établissement], [2026-2027]
-- **Licence du code :** [à choisir, par exemple MIT]. Les données HAM10000 restent soumises à leur propre licence.
+- Ourari Ranim · Ayadi Soumaya — ISI Arian - 2026-2027
 
 > ⚠️ Ce projet est une démonstration de recherche. Il ne doit pas être utilisé pour un diagnostic médical.
